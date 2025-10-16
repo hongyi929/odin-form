@@ -1,0 +1,73 @@
+@font-face {
+    font-family: Norse;
+    src: url(fonts/Norse-Bold.woff2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+}
+
+body > div {
+    height: 100%;
+}
+
+/* Left Panel Styling */
+
+.left-panel {
+    width: 40%;
+    background-image: url(images/jisang-jung-RbV76U5nyqs-unsplash.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+     font-family: Arial, sans-serif;
+    font-size: 12px;
+}
+
+.left-panel > p {
+    margin: 15px 0px;
+    text-align: center;
+    color: white;
+}
+
+.logo {
+    height: 150px;
+    margin: 200px 0px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.445);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-family: Norse;
+    font-size: 3rem;
+    color: white;
+}
+
+.logo > img {
+    height: 80%;
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+   
+}
+
+a:visited {
+    color: white;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Right Panel Styling */
