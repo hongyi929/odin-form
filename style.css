@@ -3,6 +3,16 @@
     src: url(fonts/Norse-Bold.woff2);
 }
 
+.roboto {
+    font-family: "Roboto";
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +24,7 @@ body {
     height: 100vh;
 }
 
-body > div {
+body>div {
     height: 100%;
 }
 
@@ -27,11 +37,11 @@ body > div {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-     font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 12px;
 }
 
-.left-panel > p {
+.left-panel>p {
     margin: 15px 0px;
     text-align: center;
     color: white;
@@ -51,14 +61,14 @@ body > div {
     color: white;
 }
 
-.logo > img {
+.logo>img {
     height: 80%;
 }
 
 a {
     text-decoration: none;
     font-weight: bold;
-   
+
 }
 
 a:visited {
@@ -71,3 +81,61 @@ a:hover {
 }
 
 /* Right Panel Styling */
+
+.right-panel {
+    height: 100%;
+    background-color: rgb(247, 241, 241);
+    width: 60%;
+}
+
+.top,
+.middle,
+.bottom {
+    padding: 30px;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 80%;
+    height: 300px;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold
+}
+
+.top>p {
+    padding-top: 10px;
+}
+
+.top>p:last-child {
+    margin-bottom: 20px;
+}
+
+.top span {
+    font-style: italic;
+}
+
+.middle {
+    background-color: white;
+    box-shadow: 0px 8px 10px -10px black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.middle>div {
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.input-div {
+    display: flex;
+    flex-direction: column;
+    padding-right: 20px;
+    width: 100%;
+    font-family: Roboto;    
+}
